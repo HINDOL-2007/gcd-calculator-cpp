@@ -17,6 +17,11 @@ int main(){
         cout<<"The GCD of negative number is not defined"<<endl;
         return 0;
     }
+    if (a==0 || b==0)
+    {
+        cout<<"The GCD of zero is not defined"<<endl;
+        return 0;
+    }
     if(a<b){
         swap(a,b);
     }
@@ -37,4 +42,4 @@ int main(){
     }
     cout<<"The GCD of the two numbers is :- "<<b<<endl;
 return 0;
-}    
+}
